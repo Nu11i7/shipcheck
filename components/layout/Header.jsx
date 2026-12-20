@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-const Header = () => {
+
+export default function Header () {
 
   return (
     <header className="bg-white text-slate-900 h-16 border-b border-slate-200">
@@ -20,5 +21,3 @@ const Header = () => {
     </header>
   );
 };
-
-export default Header;
